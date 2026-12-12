@@ -48,7 +48,7 @@ Updated daily from the live service. These are the same lists Disify uses.
 
 | File | Contents | Entries |
 | --- | --- | --- |
-| [`domains.txt`](domains.txt) | Disposable email domains | 66,973 |
+| [`domains.txt`](domains.txt) | Disposable email domains | 66,974 |
 | [`mx.txt`](mx.txt) | Mail servers used by disposable providers | 1,798 |
 
 One entry per line, sorted, UTF-8. Current copies are also served at
