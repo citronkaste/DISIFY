@@ -992,7 +992,6 @@ mail.goldamccare.xyz
 mail.goldcoolmaintenance.xyz
 mail.goldcoolservice.xyz
 mail.goldenmaint.xyz
-mail.golym.fyi
 mail.gosiper.com
 mail.gotkmail.com
 mail.greencafe24.com
@@ -1438,7 +1437,6 @@ mail.thevillamaintenance.com
 mail.throwaway.io
 mail.tilalalghafmaintenance.com
 mail.timothyjsilverman.com
-mail.tirilin.com
 mail.tmails.top
 mail.topacservice.xyz
 mail.topclassacservice.xyz
